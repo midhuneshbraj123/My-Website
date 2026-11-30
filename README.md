@@ -15,4 +15,4 @@ A simple webpage dedicated to the life, achievements, and legacy of Dr. A.P.J. A
 1. Download or clone both `index.html` and `style.css` into the same folder.
 2. Double-click `index.html` to open it in any web browser (Chrome, Edge, Safari, or Firefox).
 
-![Uploading banner 3.png…]()
+<img width="1897" height="965" alt="banner 3" src="https://github.com/user-attachments/assets/5f70ec2b-5f00-409c-b967-83e3a69a4292" />
